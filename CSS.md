@@ -366,7 +366,7 @@ text-decoration:
 
 ## 块元素
 
-常见块元素：<h1>-<h6>、<p>、<div>、<ul>、<ol>、<li>
+常见块元素：`<h1>-<h6>、<p>、<div>、<ul>、<ol>、<li>`
 
 特点：
 
