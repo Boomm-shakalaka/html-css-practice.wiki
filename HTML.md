@@ -100,7 +100,7 @@
 
 ## 特殊字符
 
-![image.png](image.png)
+![image.png](notion/img/特殊字符.png)
 
 # HTML表格
 
