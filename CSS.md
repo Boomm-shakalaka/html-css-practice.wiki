@@ -2,7 +2,7 @@
 
 # CSS语法规范
 
-![image.png](image.png)
+![image.png](notion/img/CSS语法规范.png)
 
 ```html
 <head>
@@ -18,7 +18,7 @@
 
 # CSS基础选择器
 
-![image.png](image%201.png)
+![image.png](notion/img/CSS基础选择器.png)
 
 ## 标签选择器
 
@@ -525,7 +525,7 @@ text-decoration:
 - 子标签会继承父标签得某些样式（text-,font-,line-,color属性）
 - 行高继承性 （这里的1.5指当前元素文字font-size大小的1.5倍）
     
-    ![image.png](image%202.png)
+    ![image.png](notion/img/CSS继承性.png)
     
 
 ## 优先级
@@ -551,7 +551,7 @@ text-decoration:
     </body>
     ```
     
-    ![image.png](image%203.png)
+    ![image.png](notion/img/CSS优先级.png)
     
 
 # CSS盒子模型
@@ -569,7 +569,7 @@ text-decoration:
 - padding 内边距
 - margin 外边距
 
-![image.png](image%204.png)
+![image.png](notion/img/CSS盒子模型.png)
 
 ```html
 <head>
@@ -598,9 +598,9 @@ text-decoration:
 
 ## 外边距合并
 
-![image.png](image%205.png)
+![image.png](notion/img/CSS外边距合并1.png)
 
-![image.png](image%206.png)
+![image.png](notion/img/CSS外边距合并2.png)
 
 ## 清除内外边距
 
@@ -632,7 +632,7 @@ box-shadow: h-shadow v-shadow blur spread color inset;
 text-shadow: h-shadow v-shadow blur color
 ```
 
-![image.png](image%207.png)
+![image.png](notion/img/CSS盒子阴影.png)
 
 # CSS浮动
 
@@ -649,9 +649,9 @@ text-shadow: h-shadow v-shadow blur color
 
 ## 为什么使用浮动
 
-![image.png](image%208.png)
+![image.png](notion/img/CSS浮动1.png)
 
-![image.png](image%209.png)
+![image.png](notion/img/CSS浮动2.png)
 
 ## 浮动语法
 
@@ -671,9 +671,9 @@ float: none/left/right;
 
 # Chrome调试工具
 
-![image.png](image%2010.png)
+![image.png](notion/img/Chrome调试工具1.png)
 
-![image.png](image%2011.png)
+![image.png](notion/img/Chrome调试工具2.png)
 
 # 练习题
 
